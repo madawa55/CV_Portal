@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Template",
-  description: "A minimal Next.js starter template",
+  title: "CV Builder — Country-Specific CV Formatter",
+  description:
+    "Build a professional CV tailored to the country you're applying to. Supports US, UK, Germany, France, Japan, UAE, and more.",
 };
 
 export default function RootLayout({
