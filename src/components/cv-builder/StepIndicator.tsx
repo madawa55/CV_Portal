@@ -12,7 +12,8 @@ const steps: Step[] = [
   { id: 3, label: "Experience", icon: "💼" },
   { id: 4, label: "Education", icon: "🎓" },
   { id: 5, label: "Skills", icon: "⚡" },
-  { id: 6, label: "Preview", icon: "👁️" },
+  { id: 6, label: "Job Match", icon: "🎯" },
+  { id: 7, label: "Preview", icon: "👁️" },
 ];
 
 interface StepIndicatorProps {

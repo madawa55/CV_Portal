@@ -2,9 +2,9 @@
 
 ## Current State
 
-**Template Status**: ✅ Ready for development
+**Template Status**: ✅ CV Builder with Job Match Analysis
 
-The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. It's ready for AI-assisted expansion to build any type of application.
+The template has been expanded into a full CV Builder application with country-specific formatting and job match analysis.
 
 ## Recently Completed
 
@@ -14,6 +14,9 @@ The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. I
 - [x] ESLint configuration
 - [x] Memory bank documentation
 - [x] Recipe system for common features
+- [x] Full CV Builder application (Steps 1–7)
+- [x] New Zealand country format added
+- [x] Step 6: Job Match Analysis — keyword analysis, match score, auto-improve summary & skills
 
 ## Current Structure
 
@@ -23,6 +26,9 @@ The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. I
 | `src/app/layout.tsx` | Root layout | ✅ Ready |
 | `src/app/globals.css` | Global styles | ✅ Ready |
 | `.kilocode/` | AI context & recipes | ✅ Ready |
+| `src/components/cv-builder/` | CV Builder components (7 steps) | ✅ Ready |
+| `src/lib/country-formats.ts` | 11 country formats incl. NZ | ✅ Ready |
+| `src/lib/cv-types.ts` | TypeScript types | ✅ Ready |
 
 ## Current Focus
 
@@ -86,3 +92,5 @@ export async function GET() {
 |------|---------|
 | Initial | Template created with base setup |
 | 2026-02-27 | Built full CV Builder application with country-specific formatting |
+| 2026-02-27 | Added New Zealand country format |
+| 2026-02-27 | Added Step 6 Job Match Analysis with auto-improve feature |

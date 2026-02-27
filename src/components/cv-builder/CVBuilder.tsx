@@ -8,7 +8,8 @@ import Step2PersonalInfo from "./Step2PersonalInfo";
 import Step3Experience from "./Step3Experience";
 import Step4Education from "./Step4Education";
 import Step5Skills from "./Step5Skills";
-import Step6Preview from "./Step6Preview";
+import Step6JobMatch from "./Step6JobMatch";
+import Step7Preview from "./Step6Preview";
 
 const initialData: CVData = {
   targetCountry: "",
@@ -41,7 +42,7 @@ export default function CVBuilder() {
     setData((prev) => ({ ...prev, ...partial }));
   };
 
-  const goNext = () => setStep((s) => Math.min(s + 1, 6));
+  const goNext = () => setStep((s) => Math.min(s + 1, 7));
   const goBack = () => setStep((s) => Math.max(s - 1, 1));
 
   return (
@@ -71,7 +72,7 @@ export default function CVBuilder() {
 
       {/* Main Content */}
       <main className="max-w-5xl mx-auto px-4 py-8">
-        <div className={`${step === 6 ? "max-w-none" : "max-w-2xl mx-auto"}`}>
+        <div className={`${step === 7 ? "max-w-none" : "max-w-2xl mx-auto"}`}>
           {step === 1 && (
             <Step1CountryJob data={data} onChange={updateData} onNext={goNext} />
           )}
@@ -88,7 +89,10 @@ export default function CVBuilder() {
             <Step5Skills data={data} onChange={updateData} onNext={goNext} onBack={goBack} />
           )}
           {step === 6 && (
-            <Step6Preview data={data} onBack={goBack} onEdit={setStep} />
+            <Step6JobMatch data={data} onChange={updateData} onNext={goNext} onBack={goBack} />
+          )}
+          {step === 7 && (
+            <Step7Preview data={data} onBack={goBack} onEdit={setStep} />
           )}
         </div>
       </main>
